@@ -1,0 +1,13 @@
+[
+    {
+        "material_id": "MAT-000002",
+        "material_code": "MAT-PR-001",
+        "material_name": "Industrial Steel",
+        "material_type": "RAW",
+        "base_unit": "KG",
+        "description": "Steel required for purchase requisition testing",
+        "status": "ACTIVE",
+        "created_at": "2026-12-03T19:15:21.751371+00:00",
+        "updated_at": null
+    }
+]

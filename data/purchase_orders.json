@@ -1,0 +1,35 @@
+[
+    {
+        "purchase_order_id": "PO-000001",
+        "purchase_requisition_id": "PR-000001",
+        "vendor_id": "VEN-000002",
+        "vendor_code": "VEN-PO-001",
+        "vendor_name": "Global Industrial Suppliers",
+        "purchasing_organization": "PO01",
+        "purchasing_group": "PG01",
+        "company_code": "1000",
+        "order_date": "2026-12-04",
+        "delivery_date": "2027-01-20",
+        "currency": "INR",
+        "description": "Updated purchase order for industrial steel",
+        "items": [
+            {
+                "material_id": "MAT-000002",
+                "material_code": "MAT-PR-001",
+                "material_name": "Industrial Steel",
+                "quantity": 100.0,
+                "unit": "KG",
+                "unit_price": 250.0,
+                "total_price": 25000.0,
+                "storage_location_code": null,
+                "item_text": "Industrial steel supply",
+                "received_quantity": 100.0,
+                "remaining_quantity": 0.0
+            }
+        ],
+        "total_amount": 25000.0,
+        "status": "COMPLETED",
+        "created_at": "2026-12-03T19:22:13.400306+00:00",
+        "updated_at": "2026-12-04T03:45:49.140837+00:00"
+    }
+]

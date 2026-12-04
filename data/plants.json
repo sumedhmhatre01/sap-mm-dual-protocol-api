@@ -1,0 +1,9 @@
+[
+    {
+        "plant_id": "PLANT-000001",
+        "plant_code": "PLANT-1000",
+        "plant_name": "Mumbai Manufacturing Plant",
+        "description": "Main manufacturing plant",
+        "status": "ACTIVE"
+    }
+]

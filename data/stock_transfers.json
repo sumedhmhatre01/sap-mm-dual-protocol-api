@@ -1,0 +1,19 @@
+[
+    {
+        "stock_transfer_id": "ST-000001",
+        "transfer_date": "2026-12-04",
+        "material_id": "MAT-000002",
+        "material_code": "MAT-PR-001",
+        "material_name": "Industrial Steel",
+        "source_plant_code": "PLANT-1000",
+        "source_storage_location_code": "RM01",
+        "destination_plant_code": "PLANT-1000",
+        "destination_storage_location_code": "FG01",
+        "quantity": 20.0,
+        "unit": "KG",
+        "transferred_by": "Warehouse Manager",
+        "reference_document": "ST-REF-1001",
+        "description": "Transfer industrial steel to finished goods storage",
+        "created_at": "2026-12-04T03:57:55.861618+00:00"
+    }
+]

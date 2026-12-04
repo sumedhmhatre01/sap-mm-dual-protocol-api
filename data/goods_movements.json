@@ -1,0 +1,18 @@
+[
+    {
+        "goods_movement_id": "GM-000001",
+        "movement_type": "GOODS_ISSUE",
+        "movement_date": "2026-12-04",
+        "reference_document": "ISSUE-1001",
+        "performed_by": "Warehouse Manager",
+        "description": "Industrial steel issued for production",
+        "material_id": "MAT-000002",
+        "material_code": "MAT-PR-001",
+        "material_name": "Industrial Steel",
+        "plant_code": "PLANT-1000",
+        "storage_location_code": "RM01",
+        "quantity": 10.0,
+        "unit": "KG",
+        "created_at": "2026-12-04T03:53:51.083155+00:00"
+    }
+]

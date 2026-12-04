@@ -1,0 +1,29 @@
+[
+    {
+        "purchase_requisition_id": "PR-000001",
+        "requisition_type": "STANDARD",
+        "requested_by": "Purchase Department",
+        "plant_code": "PLANT-1000",
+        "required_date": "2027-01-15",
+        "description": "Purchase requisition for industrial steel",
+        "items": [
+            {
+                "material_id": "MAT-000002",
+                "material_code": "MAT-PR-001",
+                "material_name": "Industrial Steel",
+                "quantity": 100.0,
+                "unit": "KG",
+                "storage_location_code": null,
+                "item_text": "Industrial steel required for production"
+            }
+        ],
+        "status": "APPROVED",
+        "created_at": "2026-12-03T19:16:49.250161+00:00",
+        "updated_at": "2026-12-03T19:21:38.949248+00:00",
+        "approved_by": "Purchase Manager",
+        "approved_at": "2026-12-03T19:21:38.949248+00:00",
+        "rejected_by": null,
+        "rejected_at": null,
+        "rejection_reason": null
+    }
+]

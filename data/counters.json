@@ -1,0 +1,10 @@
+{
+    "material": 3,
+    "vendor": 2,
+    "purchase_requisition": 1,
+    "purchase_order": 1,
+    "goods_receipt": 2,
+    "inventory": 2,
+    "goods_movement": 1,
+    "stock_transfer": 1
+}

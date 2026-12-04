@@ -1,0 +1,48 @@
+[
+    {
+        "goods_receipt_id": "GR-000001",
+        "purchase_order_id": "PO-000001",
+        "received_by": "Warehouse Manager",
+        "posting_date": "2026-12-04",
+        "delivery_note": "DN-1001",
+        "description": "Initial partial receipt of industrial steel",
+        "items": [
+            {
+                "material_id": "MAT-000002",
+                "material_code": "MAT-PR-001",
+                "material_name": "Industrial Steel",
+                "quantity": 40.0,
+                "unit": "KG",
+                "storage_location_code": null,
+                "plant_code": "PLANT-1000",
+                "item_text": "First delivery",
+                "purchase_order_item_quantity": 100.0,
+                "remaining_quantity_after_receipt": 60.0
+            }
+        ],
+        "created_at": "2026-12-04T03:43:28.515173+00:00"
+    },
+    {
+        "goods_receipt_id": "GR-000002",
+        "purchase_order_id": "PO-000001",
+        "received_by": "Warehouse Manager",
+        "posting_date": "2026-12-04",
+        "delivery_note": "DN-1002",
+        "description": "Final receipt of industrial steel",
+        "items": [
+            {
+                "material_id": "MAT-000002",
+                "material_code": "MAT-PR-001",
+                "material_name": "Industrial Steel",
+                "quantity": 60.0,
+                "unit": "KG",
+                "storage_location_code": null,
+                "plant_code": "PLANT-1000",
+                "item_text": "Final delivery",
+                "purchase_order_item_quantity": 100.0,
+                "remaining_quantity_after_receipt": 0.0
+            }
+        ],
+        "created_at": "2026-12-04T03:45:49.140837+00:00"
+    }
+]

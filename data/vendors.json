@@ -1,0 +1,14 @@
+[
+    {
+        "vendor_id": "VEN-000002",
+        "vendor_code": "VEN-PO-001",
+        "vendor_name": "Global Industrial Suppliers",
+        "email": "sales@globalindustrial.com",
+        "phone": "9876543210",
+        "address": "Mumbai, Maharashtra",
+        "country": "India",
+        "status": "ACTIVE",
+        "created_at": "2026-12-03T19:20:18.204872+00:00",
+        "updated_at": null
+    }
+]

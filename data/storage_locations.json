@@ -1,0 +1,18 @@
+[
+    {
+        "storage_location_id": "SLOC-000001",
+        "storage_location_code": "RM01",
+        "storage_location_name": "Raw Materials Storage",
+        "plant_code": "PLANT-1000",
+        "description": "Raw materials warehouse",
+        "status": "ACTIVE"
+    },
+    {
+        "storage_location_id": "SLOC-000002",
+        "storage_location_code": "FG01",
+        "storage_location_name": "Finished Goods Storage",
+        "plant_code": "PLANT-1000",
+        "description": "Finished goods warehouse",
+        "status": "ACTIVE"
+    }
+]
